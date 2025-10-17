@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Rinki & Souri 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Star Background -->
+  <canvas id="stars"></canvas>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Balloons -->
+  <div class="balloons">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+  </div>
+
+  <div class="container">
+    <h1 class="fade-in">🎉 Happy Birthday My Goru! 🎂</h1>
+    <h2 class="slide-in">💖 Rinki & Souri 💖</h2>
+    <h3 class="fade-in-delay">It's our birthday, we both share the same day! 🥰</h3>
+
+    <!-- Big Photo -->
+    <img src="rinki.jpg" alt="Rinki (Goru)" class="friend-photo" />
+
+    <!-- Countdown Timer -->
+    <div class="countdown">
+      <p>⏰ Countdown to Our Birthday:</p>
+      <h3 id="countdown-timer">Loading...</h3>
+    </div>
+
+    <!-- Surprise Button -->
+    <button id="surprise-btn">Click for a Surprise 🎁</button>
+
+    <!-- Hidden Surprise Section -->
+    <div id="surprise" class="hidden">
+      <img src="https://i.imgur.com/0Z8Fq1A.gif" alt="Birthday Cake" />
+      <audio id="song" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7b77f77f9d.mp3?filename=happy-birthday-116507.mp3"></audio>
+      <p>🎶 Happy Birthday to Us 🎶</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
